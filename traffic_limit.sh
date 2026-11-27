@@ -22,7 +22,7 @@
 
 #------------------------- 可配置项 -------------------------
 IFACE="ens3"                 # 网卡名（ip -o link show 查看）
-MONTHLY_LIMIT_GB=185         # 月度计费流量上限(GB)，免费额度200GB，留15GB余量
+MONTHLY_LIMIT_GB=190         # 月度计费流量上限(GB)，免费额度200GB，留10GB余量
 WARN_PERCENT=90              # 达到该百分比(占上限)时告警，未断流
 BILL_MODE="max"              # 计费口径：max=主流量(共享带宽/GA/Anycast)  tx=仅出向(ECS/EIP)
 BLOCK_INBOUND=1              # 1=断流时同时拦入向(更彻底) 0=只拦出向
